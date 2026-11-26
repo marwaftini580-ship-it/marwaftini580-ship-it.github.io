@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Marwa Ftini · Étudiante ingénieure Génie Logiciel · PFE 2027</title>
+  <meta name="description" content="Portfolio de Marwa Ftini, étudiante ingénieure en génie logiciel (EPI Sousse). Full-Stack, Spring Boot, React, Angular, Deep Learning. Recherche un PFE de 4 mois à partir de février 2027." />
+  <meta name="author" content="Marwa Ftini" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://marwaftini580-ship-it.github.io/" />
+  <meta property="og:image" content="https://marwaftini580-ship-it.github.io/assets/img/photo.webp" />
+  <meta property="og:title" content="Marwa Ftini · PFE à partir de février 2027" />
+  <meta property="og:description" content="Full-Stack · Spring Boot · React · Angular · Deep Learning. Projets, parcours, CV et contact." />
+  <meta name="theme-color" content="#0a0e1a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#main">Aller au contenu</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></symbol>
+      <symbol id="i-brief" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/></symbol>
+      <symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></symbol>
+      <symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M12 18v-6M9 15l3 3 3-3"/></symbol>
+      <symbol id="i-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></symbol>
+    </defs>
+  </svg>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="logo" aria-label="Haut de page"><span class="mark">MF</span><span>Marwa Ftini</span></a>
+      <nav class="nav-links" aria-label="Menu principal">
+        <a href="#about">À propos</a>
+        <a href="#experience">Parcours</a>
+        <a href="#projects">Projets</a>
+        <a href="#skills">Compétences</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-right">
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="Changer le thème">◐</button>
+        <a class="btn btn-primary btn-sm" data-link="cv" href="#" target="_blank" rel="noopener">CV</a>
+      </div>
+    </div>
+    <div class="progress" id="progress"></div>
+  </header>
+
+  <main id="main">
+    <!-- 1. ACCUEIL -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <div class="status anim" style="--d:.05s"><span class="dot"></span><span data-fill="availability"></span></div>
+          <p class="hello anim" style="--d:.15s">Bonjour, je suis</p>
+          <h1 class="anim" style="--d:.25s"><span data-fill="firstName"></span> <span class="grad-text" data-fill="lastName"></span></h1>
+          <div class="typed-line anim" style="--d:.35s" aria-live="polite"><span id="typed"></span><span class="cursor"></span></div>
+          <p class="lead anim" style="--d:.45s" data-fill="pitch"></p>
+          <ul class="facts anim" style="--d:.5s" id="facts"></ul>
+          <div class="hero-actions anim" style="--d:.6s">
+            <a class="btn btn-wa" data-link="whatsapp" href="#" target="_blank" rel="noopener">Me contacter sur WhatsApp</a>
+            <a class="btn btn-primary" data-link="cv" href="#" target="_blank" rel="noopener">Voir mon CV</a>
+          </div>
+          <div class="socials anim" style="--d:.7s">
+            <a class="btn btn-ghost btn-sm" data-link="linkedin" href="#" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn btn-ghost btn-sm" data-link="github" href="#" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn btn-ghost btn-sm" data-link="email" href="#">Email</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="photo-wrap anim-zoom">
+            <div class="halo"></div>
+            <div class="photo-ring">
+              <span class="initials">MF</span>
+              <img src="assets/img/photo.webp" alt="Photo de Marwa Ftini" width="340" height="340" onerror="this.remove()" />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container"><div class="stats anim" style="--d:.8s" id="stats"></div></div>
+    </section>
+
+    <!-- 2. À PROPOS -->
+    <section id="about">
+      <div class="container">
+        <header class="sec-head reveal"><span class="sec-num">01</span><div><h2>Ce que j'apporte à votre équipe</h2><p>Une future ingénieure qui sait construire une application de bout en bout.</p></div></header>
+        <div class="why-grid" id="whyGrid"></div>
+      </div>
+    </section>
+
+    <!-- 3. PARCOURS -->
+    <section id="experience">
+      <div class="container">
+        <header class="sec-head reveal"><span class="sec-num">02</span><div><h2>Parcours</h2><p>Cinq années d'études supérieures à l'EPI, dont trois en cycle ingénieur en génie logiciel.</p></div></header>
+        <div class="journey">
+          <div class="timeline" id="timeline"></div>
+          <aside class="side">
+            <div class="card reveal"><h3 class="card-title">Certification</h3><div id="certList"></div></div>
+            <div class="card reveal"><h3 class="card-title">Langues</h3><div id="langList"></div></div>
+            <div class="card reveal"><h3 class="card-title">Centres d'intérêt</h3><div class="chips" id="interestList"></div></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROJETS -->
+    <section id="projects">
+      <div class="container">
+        <header class="sec-head reveal"><span class="sec-num">03</span><div><h2>Projets</h2><p>Mes projets académiques, et mes dépôts GitHub synchronisés automatiquement.</p></div></header>
+        <div class="tabs reveal" role="tablist">
+          <button type="button" class="tab active" role="tab" aria-selected="true" data-tab="cv">★ Projets phares <span class="count" id="cvTabCount"></span></button>
+          <button type="button" class="tab" role="tab" aria-selected="false" data-tab="gh"><span class="live-dot"></span> GitHub en direct <span class="count" id="ghTabCount">…</span></button>
+        </div>
+
+        <div class="tab-panel" id="panel-cv" role="tabpanel">
+          <div class="projects" id="projectsGrid"></div>
+        </div>
+
+        <div class="tab-panel" id="panel-gh" role="tabpanel" hidden>
+          <div class="gh-tools"><input type="search" id="ghSearch" placeholder="Rechercher un projet ou une technologie…" aria-label="Rechercher un dépôt" /></div>
+          <div class="filters" id="ghFilters" role="group" aria-label="Filtrer par langage"></div>
+          <div class="projects" id="ghGrid" aria-live="polite"></div>
+          <p class="gh-source" id="ghSource"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. COMPÉTENCES -->
+    <section id="skills">
+      <div class="container">
+        <header class="sec-head reveal"><span class="sec-num">04</span><div><h2>Compétences techniques</h2></div></header>
+        <div class="skills" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 6. CONTACT -->
+    <section id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-intro">
+            <span class="status"><span class="dot"></span> Disponible dès février 2027 · 4 mois</span>
+            <h2>Vous avez un sujet de PFE ?<br><span class="grad-text">Parlons-en.</span></h2>
+            <p>Je serais ravie d'échanger avec votre équipe. Je réponds rapidement.</p>
+            <a class="scan-box" href="assets/qr-code.png" target="_blank" rel="noopener" aria-label="Scanner le QR code du portfolio">
+              <img src="assets/qr-code.svg" alt="QR code du portfolio" width="104" height="104" />
+              <span><b>Scannez-moi</b>Ouvrez mon portfolio sur votre téléphone en un scan.</span>
+            </a>
+          </div>
+          <div class="contact-list" id="contactList"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year">2026</span> Marwa Ftini · Projets synchronisés avec l'API GitHub</div>
+  </footer>
+
+  <script src="data/profile.js"></script>
+  <script src="js/github.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

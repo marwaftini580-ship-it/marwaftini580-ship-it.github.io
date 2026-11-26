@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<title>Badge portfolio · Marwa Ftini</title>
+<style>
+  @page{size:A6 portrait;margin:0}
+  *{box-sizing:border-box;margin:0}
+  body{background:#e9edf7;display:grid;place-items:center;min-height:100vh;font-family:'Segoe UI',system-ui,sans-serif}
+  .badge{width:105mm;height:148mm;background:linear-gradient(160deg,#0a0e1a,#1b1550);color:#fff;border-radius:6mm;padding:10mm;display:flex;flex-direction:column;align-items:center;text-align:center;gap:4mm}
+  .mark{position:relative;overflow:hidden;width:26mm;height:26mm;border-radius:50%;background:linear-gradient(135deg,#7c5cff,#22d3ee);display:grid;place-items:center;font-weight:800;font-size:9mm}
+  .mark img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  h1{font-size:8mm;line-height:1.1}
+  .role{color:#9aa6c4;font-size:3.6mm}
+  .tag{background:#22d3ee22;border:1px solid #22d3ee;color:#22d3ee;padding:1.5mm 4mm;border-radius:99px;font-size:3.4mm;font-weight:700}
+  .qr{background:#fff;border-radius:4mm;padding:3mm;margin-top:auto}
+  .qr img{width:46mm;height:46mm;display:block}
+  .scan{font-size:3.4mm;color:#cbd3ea}
+  @media print{body{background:none;display:block}.badge{border-radius:0}}
+</style>
+</head>
+<body>
+  <div class="badge">
+    <div class="mark"><img src="../assets/img/photo.webp" alt="Marwa Ftini" onerror="this.remove()">MF</div>
+    <h1>Marwa Ftini</h1>
+    <p class="role">Étudiante ingénieure · Génie Logiciel<br>EPI Sousse</p>
+    <span class="tag">PFE dès février 2027 · 4 mois</span>
+    <div class="qr"><img src="../assets/qr-code.svg" alt="QR code du portfolio" /></div>
+    <p class="scan">Scannez pour ouvrir mon portfolio</p>
+  </div>
+</body>
+</html>
